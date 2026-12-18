@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt88f0f",
+   "platform": "ps4",
+   "name": "GRAN TURISMO SPORT",
+   "cover": "covers/nmxt88f0f-mxt8b67y.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "سباق، محاكاة قيادة",
+   "sizeGB": 110,
+   "releaseDate": "2017-02-24",
+   "developer": "",
+   "players": "1–2 محلي (شاشة منقسمة)",
+   "rating": "",
+   "note": "",
+   "aliases": "جران توريزمو سبورت غران توريزمو سبورت سباق سيارات GT Sport",
+   "desc": "لعبة محاكاة القيادة الواقعية (The Real Driving Simulator) من تطوير Polyphony Digital وحصرية على PlayStation، تقدم مجموعة كبيرة من السيارات الرياضية وحلبات السباق العالمية مع رسوميات واقعية وأطوار لعب فردية وتنافس محلي على شاشة منقسمة."
+  },
+  {
    "id": "nmxt85e20",
    "platform": "ps4",
    "name": "JUST CAUSE 4 GOLD EDITION",
