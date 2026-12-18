@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt8f031",
+   "platform": "ps4",
+   "name": "CAR MECHANIC SIMULATOR",
+   "cover": "covers/nmxt8f031-mxt8kljo.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "محاكاة، سيارات، صيانة وتعديل",
+   "sizeGB": 25,
+   "releaseDate": "2019-11-12",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "كار ميكانيك محاكي ميكانيكي السيارات محاكي تصليح السيارات تصليح سيارات Car Mechanic Simulator",
+   "desc": "لعبة محاكاة واقعية من تطوير Red Dot Games ونشر PlayWay، تتيح لك إدارة ورشة صيانة سيارات متكاملة حيث تقوم بفحص الأعطال، تفكيك وتركيب المحركات والقطع، طلاء وتعديل السيارات، وإعادة ترميم السيارات الكلاسيكية وبيعها لتحقيق الأرباح"
+  },
+  {
    "id": "nmxt8bttx",
    "platform": "ps4",
    "name": "DYING LIGHT 2 STAY HUMAN",
