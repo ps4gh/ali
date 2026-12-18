@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxta6543",
+   "platform": "ps4",
+   "name": "METRO EXODUS",
+   "cover": "covers/nmxta6543-mxta88i2.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب منظور أول، رعب البقاء",
+   "sizeGB": 70,
+   "releaseDate": "2020-06-26",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "مترو إكسودس، مترو اكسودس، مترو، رعب وبقاء، تصويب، Metro Exodus",
+   "desc": "لعبة تصويب منظور أول ورعب بقاء من تطوير 4A Games ونشر Deep Silver، تقود فيها أرتيوم وفريقه في رحلة ملحمية على متن القطار عبر البرية الروسية المدمرة بعد نهاية العالم، حيث تواجه مخاطر البقاء والوحوش الطافرة مع تغير الفصول، وتستكمل القصة بإضافة The Two Colonels"
+  },
+  {
    "id": "nmxta16n0",
    "platform": "ps4",
    "name": "ONE PIECE ODYSSEY",
