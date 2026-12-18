@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt82g80",
+   "platform": "ps4",
+   "name": "MARVEL SPIDER-MAN: MILES MORALES",
+   "cover": "covers/nmxt82g80-mxt84v3c.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، عالم مفتوح",
+   "sizeGB": 70,
+   "releaseDate": "2020-02-14",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "PEGI 7",
+   "note": "",
+   "aliases": "سبايدرمان سبايدر مان مايلز موراليس الرجل العنكبوت مايلز موراليس",
+   "desc": "لعبة أكشن ومغامرات في عالم مفتوح من تطوير Insomniac Games ونشر PlayStation Studios، تلعب فيها بدور مايلز موراليس أثناء تعلمه السيطرة على قدراته الجديدة (مثل الضربات الكهربائية والاختفاء) لحماية مدينة نيويورك وحي هارلم كبطل خارق جديد.",
+   "hot": true
+  },
+  {
    "id": "nmxt7z8df",
    "platform": "ps4",
    "name": "GRAN TURISMO 7",
