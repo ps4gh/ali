@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt29hpc",
+   "platform": "ps4",
+   "name": "THE EVIL WITHIN",
+   "cover": "covers/nmxt29hpc-mxt2fv4m.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "رعب البقاء، أكشن",
+   "sizeGB": 45,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "PEGI 18",
+   "note": "",
+   "aliases": "ذا ايفل ويذن ذي ايفل ويذن الشر الكامن رعب The Evil Within",
+   "desc": "لعبة رعب البقاء من تطوير Tango Gameworks ونشر Bethesda، تدور حول المحقق سيباستيان كاستيانوس أثناء تحقيقه في حادثة قتل جماعي غامضة لتتحول رحلته إلى كابوس مليء بالوحوش والألغاز ومحاولات النجاة."
+  },
+  {
    "id": "nmxt1yg0z",
    "platform": "ps4",
    "name": "A WAY OUT",
