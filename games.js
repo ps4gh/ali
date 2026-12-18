@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt7z8df",
+   "platform": "ps4",
+   "name": "GRAN TURISMO 7",
+   "cover": "covers/nmxt7z8df-mxt81oq9.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "سباق، محاكاة قيادة",
+   "sizeGB": 110,
+   "releaseDate": "2022-02-04",
+   "developer": "",
+   "players": "1–2 محلي (شاشة منقسمة/مهام محددة)",
+   "rating": "",
+   "note": "",
+   "aliases": "جران توريزمو 7 غران توريزمو 7 سباق سيارات GT7",
+   "desc": "لعبة محاكاة القيادة الواقعية (The Real Driving Simulator) من تطوير Polyphony Digital ونشر PlayStation Studios، تضم مئات السيارات الكلاسيكية والحديثة وحلبات سباق عالمية مع أطوار تعديل السيارات والتصوير والسباقات الجماعية",
+   "hot": true
+  },
+  {
    "id": "nmxt29hpc",
    "platform": "ps4",
    "name": "THE EVIL WITHIN",
