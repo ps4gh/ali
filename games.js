@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt9t3av",
+   "platform": "ps4",
+   "name": "MEDAL OF HONOR: VANGUARD",
+   "cover": "covers/nmxt9t3av-mxt9vdw6.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب منظور أول، حرب عالمية",
+   "sizeGB": 10,
+   "releaseDate": "",
+   "developer": "",
+   "players": "1 (طور اللعب الجماعي المحلي بشاشة منقسمة حتى 4 لاعبين",
+   "rating": "",
+   "note": "",
+   "aliases": "ميدل أوف أونر، ميدل اوف هونر، وسام الشرف، فانجارد، حرب عالمية، Medal of Honor Vanguard",
+   "desc": "لعبة تصويب من منظور أول تدور أحداثها خلال الحرب العالمية الثانية من تطوير EA Los Angeles ونشر EA، تلعب فيها بدور الرقيب فرانك كيغان من فرقة المظليين (82nd Airborne) وتنفذ عمليات إنزال ومعارك تاريخية في أوروبا"
+  },
+  {
    "id": "nmxt8qete",
    "platform": "ps4",
    "name": "AGENT INTERCEPT",
