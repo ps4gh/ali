@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt1yg0z",
+   "platform": "ps4",
+   "name": "A WAY OUT",
+   "cover": "covers/nmxt1yg0z-mxt289c0.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، تعاونية",
+   "sizeGB": 25,
+   "releaseDate": "",
+   "developer": "",
+   "players": "2 (لعب تعاوني إجباري فقط؛ شاشة منقسمة محلياً أو عبر الأونلاين)",
+   "rating": "PEGI 16",
+   "note": "",
+   "aliases": "أواي أوت اواي اوت الهروب من السجن A Way Out",
+   "desc": "لعبة أكشن ومغامرات تعاونية بالكامل من تطوير Hazelight ونشر EA، تروي قصة سجينين (ليو وفينسنت) يتعاونان للهروب من السجن ومواجهة ماضيهما معاً عبر شاشة منقسمة",
+   "hot": true
+  },
+  {
    "id": "nmxt1uh18",
    "platform": "ps4",
    "name": "Bloodborne",
