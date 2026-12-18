@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxszyygg",
+   "platform": "ps4",
+   "name": "MAX PAYNE 3",
+   "cover": "covers/nmxszyygg-mxt0v70f.jpg",
+   "arabic": false,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب منظور ثالث",
+   "sizeGB": 25,
+   "releaseDate": "",
+   "developer": "Rockstar Studios",
+   "players": "لاعب واحد + أونلاين",
+   "rating": "",
+   "note": "",
+   "aliases": "ماكس بين 3",
+   "price": 3000,
+   "desc": "لعبة أكشن وتصويب من منظور ثالث من تطوير Rockstar Studios تدور حول الشرطي السابق ماكس باين في ساو باولو أثناء محاولته حماية عائلة ثرية والهروب من ماضيه؛ تتميز بآلية Bullet Time وتضم حزمة Complete Edition المحتويات الإضافية الصادرة للعبة"
+  },
+  {
    "id": "nmxc3vxf0",
    "platform": "ps4",
    "name": "Tom Clancy's Ghost Recon Wildlands",
