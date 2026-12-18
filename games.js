@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxtag3fs",
+   "platform": "ps4",
+   "name": "ASSASSIN'S CREED ODYSSEY",
+   "cover": "covers/nmxtag3fs-mxtahns7.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تقمص أدوار، عالم مفتوح، تاريخي",
+   "sizeGB": 70,
+   "releaseDate": "2019-06-12",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "أساسنز كريد أوديسي، اساسنز كريد، أوديسي، عالم مفتوح، Assassin's Creed Odyssey",
+   "desc": "لعبة أكشن وتقمص أدوار في عالم مفتوح من تطوير Ubisoft Quebec ونشر Ubisoft، تدور في اليونان القديمة خلال حرب البيلوبونيز حيث تختار اللعب بأليكسيوس أو كاساندرا وتخوض معارك برية وبحرية وتؤثر قراراتك على مجرى القصة"
+  },
+  {
    "id": "nmxtadb3d",
    "platform": "ps4",
    "name": "CRASH BANDICOOT 4: IT'S ABOUT TIME",
