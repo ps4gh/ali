@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt1dmwh",
+   "platform": "ps4",
+   "name": "SPYRO REIGNITED TRILOGY",
+   "cover": "covers/nmxt1dmwh-mxt1fx40.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "منصات، مغامرات، أكشن",
+   "sizeGB": 45,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "سبايرو ثلاثية",
+   "desc": "مجموعة معادة التطوير بالكامل (Remastered) من تطوير Toys for Bob ونشر Activision، وتضم الأجزاء الثلاثة الكلاسيكية الأولى من سلسلة التنين الأرجواني سبايرو برسوميات محدثة وأسلوب لعب منصات ومغامرات مناسب للعائلة.",
+   "hot": true
+  },
+  {
    "id": "nmxt16ocv",
    "platform": "ps4",
    "name": "STAR WARS BATTLEFRONT ULTIMATE EDITION",
