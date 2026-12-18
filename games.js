@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt8kz7n",
+   "platform": "ps4",
+   "name": "CALL OF DUTY: INFINITE WARFARE",
+   "cover": "covers/nmxt8kz7n-mxt8ndtm.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب منظور أول",
+   "sizeGB": 80,
+   "releaseDate": "2017-01-13",
+   "developer": "",
+   "players": "1–2 محلي (شاشة منقسمة)",
+   "rating": "",
+   "note": "",
+   "aliases": "كول أوف ديوتي، كول اوف ديوتي انفينت وارفير، كود، حرب، تصويب، Call of Duty Infinite Warfare",
+   "desc": "عبة تصويب من منظور أول من تطوير Infinity Ward ونشر Activision، تأخذك في معركة مستقبلية شاملة تمتد من الأرض إلى الفضاء مع طور قصة سينمائي وطور لعب جماعي سريع وطور زومبي ممتع بأجواء الثمانينيات."
+  },
+  {
    "id": "nmxt8f031",
    "platform": "ps4",
    "name": "CAR MECHANIC SIMULATOR",
