@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxtadb3d",
+   "platform": "ps4",
+   "name": "CRASH BANDICOOT 4: IT'S ABOUT TIME",
+   "cover": "covers/nmxtadb3d-mxtafeag.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "منصات، مغامرات، أكشن، عائلية",
+   "sizeGB": 50,
+   "releaseDate": "2021-06-25",
+   "developer": "",
+   "players": "1 (وتدعم أطوار اللعب الجماعي المحلي بالتناوب Pass N. Play حتى 4 لاعبين)",
+   "rating": "",
+   "note": "",
+   "aliases": "كراش، كراش 4، كراش بانديكوت 4، مغامرات كراش، Crash Bandicoot 4",
+   "desc": "لعبة منصات ومغامرات من تطوير Toys for Bob ونشر Activision، تُعد التكملة المباشرة للثلاثية الكلاسيكية؛ تخوض فيها مغامرة عبر الزمان والمكان مع كراش وكوكو باستخدام أربعة أقنعة كمية (Quantum Masks) ذات قدرات خاصة لإنقاذ الكون المتعد"
+  },
+  {
    "id": "nmxtab7cx",
    "platform": "ps4",
    "name": "CRASH TEAM RACING NITRO-FUELED",
