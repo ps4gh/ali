@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt1h9yv",
+   "platform": "ps4",
+   "name": "HORIZON FORBIDDEN WEST",
+   "cover": "covers/nmxt1h9yv-mxt1k3hb.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تقمص أدوار، عالم مفتوح",
+   "sizeGB": 95,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "ورايزن فوربيدن ويست",
+   "desc": "",
+   "hot": true
+  },
+  {
    "id": "nmxt1dmwh",
    "platform": "ps4",
    "name": "SPYRO REIGNITED TRILOGY",
