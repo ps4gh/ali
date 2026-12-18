@@ -86,7 +86,7 @@ window.SHOP = {
    "rating": "",
    "note": "",
    "aliases": "ستار وورز باتلفرونت",
-   "price": 2999.8,
+   "price": 3000,
    "desc": "نسخة Ultimate Edition من لعبة التصويب والأكشن Star Wars Battlefront من تطوير DICE ونشر EA، وتجمع اللعبة الأساسية مع حزم التوسعة والشخصيات والخرائط الإضافية بما فيها محتوى مستوحى من Rogue One ودعم جزئي لـ PlayStation V"
   },
   {
