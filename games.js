@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxta16n0",
+   "platform": "ps4",
+   "name": "ONE PIECE ODYSSEY",
+   "cover": "covers/nmxta16n0-mxta35lg.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "تقمص أدوار، مغامرات، أنمي، قتال أدوار",
+   "sizeGB": 110,
+   "releaseDate": "2026-12-18",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "ون بيس، ون بيس أوديسي، لوفي، قراصنة، أنمي، One Piece Odyssey",
+   "desc": "لعبة تقمص أدوار ومغامرات من تطوير ILCA ونشر Bandai Namco، تأخذك في رحلة جديدة مع لوفي وطاقم قبعة القش بعد تحطم سفينتهم على جزيرة غامضة (Waford)، حيث تخوض معارك بنظام تعاقب الأدوار وتستكشف ذكريات ومناطق شهيرة من عالم الأنمي",
+   "hot": true
+  },
+  {
    "id": "nmxt9ygfp",
    "platform": "ps4",
    "name": "RAYMAN LEGENDS",
