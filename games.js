@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt9vt0t",
+   "platform": "ps4",
+   "name": "STAR WARS JEDI: FALLEN ORDER",
+   "cover": "covers/nmxt9vt0t-mxt9xzbh.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، سولز-لايك",
+   "sizeGB": 65,
+   "releaseDate": "2019-02-16",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "ستار وورز، حرب النجوم، جيداي، فالن اوردر، Star Wars Jedi Fallen Order",
+   "desc": "لعبة أكشن ومغامرات من تطوير Respawn Entertainment ونشر EA، تدور في عالم حرب النجوم حيث تلعب بدور البادوان الشاب كال كيستيس في رحلة هروب ومواجهة ضد الإمبراطورية لإعادة بناء نظام الجيداي باستخدام سيف الليزر وقدرات القوة (Force)",
+   "hot": true
+  },
+  {
    "id": "nmxt9t3av",
    "platform": "ps4",
    "name": "MEDAL OF HONOR: VANGUARD",
