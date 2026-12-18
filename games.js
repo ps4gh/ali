@@ -19,6 +19,25 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt10f73",
+   "platform": "ps4",
+   "name": "STAR WARS JEDI SURVIVOR",
+   "cover": "covers/nmxt10f73-mxt15nlg.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، تقمص أدوار",
+   "sizeGB": 70,
+   "releaseDate": "2024-09-17",
+   "developer": "Respawn Entertainment",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "ستار وورز جيداي سرفايفر",
+   "price": 3000,
+   "desc": "لعبة أكشن ومغامرات من منظور ثالث من تطوير Respawn Entertainment ونشر Electronic Arts، تواصل قصة كال كيستيس ورفيقه BD-1 في مجرة حرب النجوم مع قتال بالسيف الضوئي واستكشاف كواكب متعددة.",
+   "hot": true
+  },
+  {
    "id": "nmxszyygg",
    "platform": "ps4",
    "name": "MAX PAYNE 3",
