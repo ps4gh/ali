@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt1uh18",
+   "platform": "ps4",
+   "name": "Bloodborne",
+   "cover": "covers/nmxt1uh18-mxt1x0xn.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تقمص أدوار، سولز",
+   "sizeGB": 50,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "PEGI 16",
+   "note": "",
+   "aliases": "بلودبورن بلود بورن لعبة بلودبورن",
+   "desc": "لعبة أكشن وتقمص أدوار قوطية من تطوير FromSoftware وحصرية على PlayStation، تأخذك إلى مدينة يارنام الملعونة لمواجهة الوحوش والكوابيس في أسلوب قتال سريع ومليء بالتحدي",
+   "hot": true
+  },
+  {
    "id": "nmxt1lrza",
    "platform": "ps4",
    "name": "GRAND THEFT AUTO IV",
