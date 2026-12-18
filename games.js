@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt85e20",
+   "platform": "ps4",
+   "name": "JUST CAUSE 4 GOLD EDITION",
+   "cover": "covers/nmxt85e20-mxt8854v.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، عالم مفتوح، تصويب",
+   "sizeGB": 70,
+   "releaseDate": "2018-10-04",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "PEGI 18",
+   "note": "",
+   "aliases": "جست كوز 4 جاست كوز 4 جست كوس 4 Just Cause 4",
+   "desc": "لعبة أكشن ومغامرات في عالم مفتوح ضخم من تطوير Avalanche Studios ونشر Square Enix، تلعب فيها بدور العميل ريكو رودريغيز لمواجهة منظمة اليد السوداء في جزيرة سوليس، مع أدوات تدمير متطورة وطقس ديناميكي عنيف (مثل الأعاصير والعواصف الرملية) وإضافات النسخة الذهبية"
+  },
+  {
    "id": "nmxt82g80",
    "platform": "ps4",
    "name": "MARVEL SPIDER-MAN: MILES MORALES",
