@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt1lrza",
+   "platform": "ps4",
+   "name": "GRAND THEFT AUTO IV",
+   "cover": "covers/nmxt1lrza-mxt1qdj1.jpg",
+   "arabic": false,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، عالم مفتوح",
+   "sizeGB": 40,
+   "releaseDate": "2010-04-10",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "جاتا 4 قراند 4 جراند ثفت أوتو 4 GTA IV",
+   "desc": "حزمة شاملة من تطوير Rockstar North ونشر Rockstar Games تضم لعبة Grand Theft Auto IV مع توسعتي The Lost and Damned وThe Ballad of Gay Tony في مدينة ليبرتي سيتي بعالم مفتوح وقصة جريمة واقعية"
+  },
+  {
    "id": "nmxt1h9yv",
    "platform": "ps4",
    "name": "HORIZON FORBIDDEN WEST",
