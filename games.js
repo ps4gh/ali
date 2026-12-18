@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt16ocv",
+   "platform": "ps4",
+   "name": "STAR WARS BATTLEFRONT ULTIMATE EDITION",
+   "cover": "covers/nmxt16ocv-mxt1cuk9.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب (منظور أول وثالث)، جماعية",
+   "sizeGB": 50,
+   "releaseDate": "2015-02-18",
+   "developer": "",
+   "players": "1–2 محلي (شاشة منقسمة/مهام محددة)",
+   "rating": "",
+   "note": "",
+   "aliases": "ستار وورز باتلفرونت",
+   "price": 2999.8,
+   "desc": "نسخة Ultimate Edition من لعبة التصويب والأكشن Star Wars Battlefront من تطوير DICE ونشر EA، وتجمع اللعبة الأساسية مع حزم التوسعة والشخصيات والخرائط الإضافية بما فيها محتوى مستوحى من Rogue One ودعم جزئي لـ PlayStation V"
+  },
+  {
    "id": "nmxt10f73",
    "platform": "ps4",
    "name": "STAR WARS JEDI SURVIVOR",
