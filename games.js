@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt9ygfp",
+   "platform": "ps4",
+   "name": "RAYMAN LEGENDS",
+   "cover": "covers/nmxt9ygfp-mxta0ipx.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "منصات، مغامرات، تعاونية، عائلية",
+   "sizeGB": 40,
+   "releaseDate": "",
+   "developer": "",
+   "players": "1–4 لاعبين (لعب تعاوني محلي على نفس الشاشة)",
+   "rating": "",
+   "note": "",
+   "aliases": "رايمان، رايمان ليجندز، ريمان، مغامرات، أطفال، عائلية، Rayman Legends",
+   "desc": "لعبة منصات ومغامرات ثنائية الأبعاد رائعة من تطوير ونشر Ubisoft، تتميز برسوميات فنية مرسومة باليد ومراحل إيقاعية موسيقية ممتعة، وتتيح لك اللعب منفرداً أو مع حتى 4 لاعبين على نفس الشاشة لإنقاذ المخلوقات السحرية.",
+   "hot": true
+  },
+  {
    "id": "nmxt9vt0t",
    "platform": "ps4",
    "name": "STAR WARS JEDI: FALLEN ORDER",
