@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt8o2lu",
+   "platform": "ps4",
+   "name": "CALL OF DUTY: ADVANCED WARFARE",
+   "cover": "covers/nmxt8o2lu-mxt8pzpu.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تصويب منظور أول",
+   "sizeGB": 75,
+   "releaseDate": "2016-06-24",
+   "developer": "",
+   "players": "1–2 محلي (شاشة منقسمة)",
+   "rating": "",
+   "note": "",
+   "aliases": "كول أوف ديوتي، كول اوف ديوتي ادفانسد وارفير، كود، حرب، تصويب، Call of Duty Advanced Warfare",
+   "desc": "لعبة تصويب من منظور أول من تطوير Sledgehammer Games ونشر Activision، تدور أحداثها في مستقبل قريب حيث تستخدم بدلة القتال الخارجية (Exoskeleton) التي تمنحك قدرات حركة وقتال متطورة في طور القصة واللعب الجماعي"
+  },
+  {
    "id": "nmxt8kz7n",
    "platform": "ps4",
    "name": "CALL OF DUTY: INFINITE WARFARE",
