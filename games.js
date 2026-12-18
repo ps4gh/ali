@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxtaic93",
+   "platform": "ps4",
+   "name": "A PLAGUE TALE: INNOCENCE",
+   "cover": "covers/nmxtaic93-mxtajrov.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، مغامرات، تسلل، رعب بقاء",
+   "sizeGB": 65,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "بلاغ تيل، إينوسنس، طاعون، مغامرات، تسلل، A Plague Tale Innocence",
+   "desc": "لعبة أكشن ومغامرات وتسلل ذات طابع قصصي مظلم من تطوير Asobo Studio ونشر Focus Home Interactive، تدور في فرنسا خلال القرن الرابع عشر وتتابع رحلة أميسيا وشقيقها الأصغر هيوغو للهروب من محاكم التفتيش وأسراب الجرذان القاتلة باستخدام الضوء والألغاز والتسلل"
+  },
+  {
    "id": "nmxtag3fs",
    "platform": "ps4",
    "name": "ASSASSIN'S CREED ODYSSEY",
