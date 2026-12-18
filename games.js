@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxtab7cx",
+   "platform": "ps4",
+   "name": "CRASH TEAM RACING NITRO-FUELED",
+   "cover": "covers/nmxtab7cx-mxtaclt5.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "1–4 محلي (شاشة منقسمة)",
+   "sizeGB": 35,
+   "releaseDate": "2020-06-16",
+   "developer": "",
+   "players": "",
+   "rating": "",
+   "note": "",
+   "aliases": "كراش سيارات، كراش تيم ريسينغ، كراش تيم ريسينج، نيترو فيولد، سباق سيارات، CTR، Crash Team Racing",
+   "desc": "نسخة معادة التطوير بالكامل (Remake) من لعبة السباقات الكلاسيكية الشهيرة، من تطوير Beenox ونشر Activision. تجمع بين حلبات وشخصيات الأجزاء الكلاسيكية مع رسوميات حديثة، وأطوار لعب فردية وجماعية حماسية حتى 4 لاعبين على نفس الشاشة مع إمكانية تخصيص السيارات والشخصيات"
+  },
+  {
    "id": "nmxta6543",
    "platform": "ps4",
    "name": "METRO EXODUS",
