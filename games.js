@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt8bttx",
+   "platform": "ps4",
+   "name": "DYING LIGHT 2 STAY HUMAN",
+   "cover": "covers/nmxt8bttx-mxt8e8au.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، تقمص أدوار، رعب البقاء، عالم مفتوح، باركور",
+   "sizeGB": 60,
+   "releaseDate": "2022-07-27",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "داينغ لايت 2 داينج لايت 2 زومبي باركور Dying Light 2",
+   "desc": "لعبة أكشن وتقمص أدوار وبقاء في عالم مفتوح مليء بالزومبي من تطوير Techland، تجمع بين القتال العنيف والباركور السريع في مدينة فيليدور حيث تؤثر قراراتك على القصة وشكل المدينة"
+  },
+  {
    "id": "nmxt88f0f",
    "platform": "ps4",
    "name": "GRAN TURISMO SPORT",
