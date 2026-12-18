@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxt8qete",
+   "platform": "ps4",
+   "name": "AGENT INTERCEPT",
+   "cover": "covers/nmxt8qete-mxt8sqz5.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-18",
+   "genre": "أكشن، سباق، أركيد، قتال سيارات",
+   "sizeGB": 8,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "أجينت إنترسبت، اجنت انترسبت، عميل سري، سباق سيارات، قتال سيارات، Agent Intercep",
+   "desc": "لعبة أكشن وسباقات أركيد سريعة من تطوير PikPok، تقود فيها سيارة تجسس متطورة (Sceptre) مزودة بأسلحة وقدرة على التحول، لمطاردة الأعداء وإنجاز المهام السرية في بيئات متنوعة بأسلوب حماسي ومليء بالانفجارات."
+  },
+  {
    "id": "nmxt8o2lu",
    "platform": "ps4",
    "name": "CALL OF DUTY: ADVANCED WARFARE",
