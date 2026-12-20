@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxvthwvr",
+   "platform": "ps4",
+   "name": "FAR CRY NEW DAWN",
+   "cover": "covers/nmxvthwvr-mxvtjv2o.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-20",
+   "genre": "أكشن، تصويب منظور أول، عالم مفتوح، مغامرات",
+   "sizeGB": 30,
+   "releaseDate": "",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "فار كراي نيو داون، فار كراي، فجر جديد، عالم مفتوح، تصويب، Far Cry New Dawn",
+   "desc": "لعبة تصويب من منظور أول في عالم مفتوح من تطوير Ubisoft Montreal ونشر Ubisoft، تُعد التكملة المباشرة لأحداث Far Cry 5 بعد 17 عاماً من الكارثة النووية؛ حيث تقود المقاومة في مقاطعة هوب لمواجهة عصابة \"الهاييواي مين\" (Highwaymen) بقيادة التوأم ميكي ولو، وتأتي نسخة Deluxe Edition بمحتويات وأسلحة ومركبات إضافية.",
+   "hot": true
+  },
+  {
    "id": "nmxvt009g",
    "platform": "ps4",
    "name": "SONIC RACING: CROSSWORLDS",
