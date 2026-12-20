@@ -19,6 +19,23 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxvpctkp",
+   "platform": "ps4",
+   "name": "FAR CRY 5",
+   "cover": "covers/nmxvpctkp-mxvph4yq.jpg",
+   "arabic": true,
+   "addedAt": "2026-12-20",
+   "genre": "أكشن، تصويب منظور أول، عالم مفتوح، مغامرات",
+   "sizeGB": 70,
+   "releaseDate": "2019-07-25",
+   "developer": "",
+   "players": "لاعب واحد",
+   "rating": "",
+   "note": "",
+   "aliases": "فار كراي 5، فار كراي، عالم مفتوح، تصويب، Far Cry 5",
+   "desc": "لعبة تصويب من منظور أول في عالم مفتوح من تطوير Ubisoft Montreal ونشر Ubisoft، تدور في مقاطعة هوب الخيالية بولاية مونتانا حيث تواجه طائفة دينية متطرفة بقيادة جوزيف سيد، وتأتي نسخة Gold Edition بإضافات ومحتويات توسعة إضافية"
+  },
+  {
    "id": "nmxvfvipg",
    "platform": "ps4",
    "name": "NBA 2K PLAYGROUNDS 2",
