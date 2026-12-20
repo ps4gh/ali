@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxvfvipg",
+   "platform": "ps4",
+   "name": "NBA 2K PLAYGROUNDS 2",
+   "cover": "covers/nmxvfvipg-mxvg30tn.jpg",
+   "arabic": false,
+   "addedAt": "2026-12-20",
+   "genre": "رياضة، كرة سلة، أركيد",
+   "sizeGB": 10,
+   "releaseDate": "2024-01-16",
+   "developer": "",
+   "players": "عدد اللاعبين: 1–4 محلي",
+   "rating": "PEGI 7",
+   "note": "",
+   "aliases": "إن بي إيه بلاي غراوندز 2، كرة سلة، سلة أركيد، NBA 2K Playgrounds 2",
+   "desc": "لعبة كرة سلة بأسلوب أركيد سريع وحماسي من تطوير Saber Interactive ونشر 2K، تضم نجوماً حاليين وأساطير من دوري NBA مع حركات استعراضية وقفزات مبالغ فيها وأطوار لعب فردية وجماعية محلية وعبر الإنترنت",
+   "hot": true
+  },
+  {
    "id": "nmxtaic93",
    "platform": "ps4",
    "name": "A PLAGUE TALE: INNOCENCE",
