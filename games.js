@@ -19,6 +19,24 @@ window.SHOP = {
  },
  "games": [
   {
+   "id": "nmxvt009g",
+   "platform": "ps4",
+   "name": "SONIC RACING: CROSSWORLDS",
+   "cover": "covers/nmxvt009g-mxvt4kjn.jpg",
+   "arabic": false,
+   "addedAt": "2026-12-20",
+   "genre": "سباق، كارتينج، أركيد، عائلية",
+   "sizeGB": 20,
+   "releaseDate": "2025-01-17",
+   "developer": "",
+   "players": "1–4 محلي (شاشة منقسمة)",
+   "rating": "",
+   "note": "",
+   "aliases": "سونيك ريسينج، سونيك ريسينغ، كروس وورلدز، سباق سونيك، سونيك سيارات، Sonic Racing CrossWorlds",
+   "desc": "لعبة سباق كارتينج سريعة وحماسية من تطوير Sonic Team ونشر SEGA، تضم 23 شخصية من عالم سونيك (مثل سونيك، تيلز، ناكلز، شادو) و24 مضماراً مع ميزة بوابات الانتقال (Travel Rings) التي تنقلك بين 15 عالماً مختلفاً أثناء السباق، مع إمكانية تخصيص 45 مركبة و70 أداة ولعب جماعي محلي حتى 4 لاعبين",
+   "hot": true
+  },
+  {
    "id": "nmxvpctkp",
    "platform": "ps4",
    "name": "FAR CRY 5",
