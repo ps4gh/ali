@@ -1468,22 +1468,6 @@ window.SHOP = {
    "platform": "ps4"
   },
   {
-   "id": "g38",
-   "name": "Gear Shifters",
-   "genre": "سباق، أكشن",
-   "sizeGB": 3,
-   "releaseDate": "2022-11-17",
-   "developer": "Numskull Games",
-   "players": "لاعب واحد",
-   "rating": "PEGI 7",
-   "arabic": false,
-   "desc": "سيارات مسلحة في سباقات قتالية مع تطوير السيارة.",
-   "note": "",
-   "cover": "covers/g38.jpg",
-   "addedAt": "2026-11-17",
-   "platform": "ps4"
-  },
-  {
    "id": "g93",
    "name": "LEGO 2K Drive",
    "genre": "سباق، عائلية",
